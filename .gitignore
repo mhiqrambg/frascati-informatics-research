@@ -1,0 +1,19 @@
+# macOS and editor files
+.DS_Store
+.idea/
+.vscode/
+
+# Local agent/session state
+.opencode/
+.claude/settings.local.json
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# Source documents retained locally; do not redistribute OECD material
+*.pdf
+Frascati Manual 2015.md
+Frascati Manual 2015 chapter 2.md
+skills/frascati-informatics-research/references/frascati-manual-2015-en.md
