@@ -22,4 +22,4 @@ Investigate whether a defined uncertainty-aware temporal fusion mechanism improv
 ## Frascati caution
 
 The artifact can support R&D only if it resolves the qualifying uncertainty and satisfies all five criteria.  
-**Frascati basis:** Chapter 2, §§2.68-2.73, pp. 67-68; §§2.13-2.20, pp. 46-48.
+**Frascati basis:** Chapter 2, §§2.68-2.73, pp. 67-68; §§2.13-2.20, pp. 48-50.

@@ -35,7 +35,7 @@ A collection of individually non-R&D systems projects can generate technological
 ## Data, big-data, benchmarking, and demonstration boundaries
 
 - General-purpose or routinely collected data are not R&D merely because they are later analysed. Data collection, processing, and interpretation can be R&D when they are specially undertaken for a scientific project, or when the project develops new methods for those activities.  
-  **Frascati basis:** Chapter 2, §2.90, p. 73.
+  **Frascati basis:** Chapter 2, §2.90, p. 72.
 - A big-data project is R&D only if it meets all five criteria, including a clearly identified original knowledge gap and resources focused on it. Tools that facilitate reproducibility are R&D only when explicitly part of the project objectives and budget; otherwise they are dissemination.  
   **Frascati basis:** Chapter 2, §2.93, pp. 73-74.
 - Standard testing and benchmarking are not R&D; devising new or substantially improved testing methods can be R&D.  
