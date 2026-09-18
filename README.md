@@ -30,6 +30,8 @@ skills/
 
 The repository deliberately does not redistribute the full OECD manual. `references/frascati-manual.md` is a limited, traceable locator ledger and is not a replacement for the official manual.
 
+Locator pages use the PDF page numbers of the official OECD PDF (`9789264239012-en.pdf`, 402 pp.), matching the `<!-- Page N -->` markers in the local conversion. The printed folio at the foot of each page is the PDF page minus 2. Every locator in the ledger and examples is verified against the official PDF.
+
 ## OpenCode
 
 This repository includes `opencode.json`, which registers `skills/` for project-local use. Restart OpenCode after cloning the repository.

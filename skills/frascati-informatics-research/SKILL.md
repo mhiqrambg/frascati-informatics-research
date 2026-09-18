@@ -200,7 +200,7 @@ Finish with **Quality-gate status**, **Ethics/data-governance status**, and a sh
 
 - Cite Frascati claims inline as: `Frascati basis: Chapter 2, §2.68, p. 67.`
 - Cite a range only when every included paragraph supports the exact claim.
-- Page numbers refer to the page marker in the local primary-source Markdown. If the marker is absent, omit the page rather than guess.
+- Page numbers refer to the PDF page numbers of the official OECD PDF, matching the `<!-- Page N -->` markers in the local primary-source Markdown. The printed folio is the PDF page minus 2. If the marker is absent, omit the page rather than guess.
 - Do not cite this skill's S2 interpretation or AI heuristic as Frascati.
 
 ## Examples
