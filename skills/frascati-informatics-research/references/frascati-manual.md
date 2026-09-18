@@ -39,6 +39,7 @@ The locator pages below are **PDF page numbers** in the official OECD PDF (`9789
 | Adaptation/customisation using available knowledge without attempting to expand the state of the art should be excluded. | Chapter 2, Table 2.1 commentary, p. 51. |
 | Innovation includes activities such as acquisition, training, marketing, design, and software development; these do not automatically meet R&D criteria. | Chapter 2, §§2.46-2.47, p. 62. |
 | A prototype can be R&D while its testing is part of an R&D project and supplies essential evidence; copied units after successful testing are not R&D. | Chapter 2, §§2.49-2.50 and Table 2.3, pp. 62-63. |
+| Beyond the five core criteria, indicators that may help identify R&D in service activities include links with public research laboratories, the involvement of staff with doctoral degrees or doctoral students, and the publication of research findings in scientific journals or conferences. | Chapter 2, §2.85, p. 71. |
 
 ## Higher education and research Master's context
 
