@@ -9,7 +9,7 @@ A portable AI skill for evaluating and transforming Master's-level Informatics t
 - Diagnoses implementation-centered proposals and transforms them into evidence-led research questions and experiments.
 - Evaluates AI, ML, CV, NLP, LLM, Edge AI, datasets, benchmarks, prototypes, RAG, and software systems without assuming that any is automatically R&D.
 - Applies the Chapter 2 exclusions (§2.8) to activities often mistaken for R&D: information services, routine testing and standardisation, specialised health care, policy-related studies, and programmatic evaluations.
-- Keeps **Frascati basis**, **S2 Informatics interpretation**, and **AI heuristic** separate.
+- Keeps **Frascati basis**, **S2 Informatics interpretation**, and **AI heuristic** separate. The Manual does not discuss AI, ML, or LLMs explicitly; AI-specific reasoning is labelled as interpretation, not as a Frascati claim.
 
 ## Repository Layout
 

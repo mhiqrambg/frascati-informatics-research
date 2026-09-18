@@ -140,6 +140,8 @@ When the user says “build an AI framework,” first classify it as **packaging
 
 Treat `existing model + new domain/dataset + deployment` as **potentially implementation-oriented; novelty needs stronger justification**. Seek method novelty, algorithm novelty, mechanism novelty, experimental novelty, knowledge novelty, or a domain-specific scientific finding.
 
+The Frascati Manual 2015 does not discuss AI, machine learning, or LLMs explicitly; Chapter 2 addresses software under §§2.68-2.73 and data/big-data under §§2.90-2.93. Apply those software and data rules by analogy and label any AI-specific reasoning as **S2 Informatics interpretation**, never as a Frascati basis.
+
 ### Software claims
 
 Apply the exact threshold in `references/software-rnd.md`: completion dependent on scientific/technological advance and systematic resolution of scientific/technological uncertainty. Known-tool websites, business systems, basic data entry, routine maintenance/debugging, and ordinary customisation are normally excluded; exceptions require evidence of significant new knowledge or advance.
