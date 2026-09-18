@@ -154,6 +154,11 @@ Do not equate dataset collection, benchmarking, feasibility assessment, a protot
 
 Do not infer R&D from enrollment. Frascati distinguishes routine education from relatively independent research-master study that contains the elements of novelty required for R&D projects and presents results. This is classification guidance, not a universal thesis rule. See `references/frascati-manual.md`.
 
+### Technology readiness level claims
+
+A technology readiness level (TRL) is not a Frascati R&D criterion. Frascati notes only that a TRL classification in use in a jurisdiction "can be assessed to determine whether it could make a contribution to improving the collection of R&D statistics". Do not treat a stated TRL (for example "TRL 6") as evidence that a project is R&D; assess the five criteria instead.  
+**Frascati basis:** Chapter 2, §2.99, p. 75.
+
 ## Output Schema
 
 Use this structure whenever evaluating a thesis idea. Keep unknown claims visibly unknown.
