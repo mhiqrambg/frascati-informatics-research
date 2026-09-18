@@ -69,10 +69,10 @@ Restart Claude Code or start a new session after installing. The folder is delib
 
 ## Example Prompts
 
-- `Apakah ide tesis saya membuat aplikasi diagnosis penyakit padi menggunakan CNN benar-benar R&D?`
-- `Transformasikan ide fine-tuning LLM untuk pendidikan menjadi research question dan experimental design.`
-- `Nilai framework Edge AI ini dengan lima kriteria Frascati.`
-- `Apakah dataset baru, benchmark model, dan prototype RAG ini merupakan knowledge contribution atau implementasi?`
+- `Is my thesis idea of building a rice-disease diagnosis app with a CNN really R&D?`
+- `Transform my idea of fine-tuning an LLM for education into a research question and an experimental design.`
+- `Evaluate this Edge AI framework against the five Frascati criteria.`
+- `Is this new dataset, model benchmark, and RAG prototype a knowledge contribution or an implementation?`
 
 ## Source and Attribution
 

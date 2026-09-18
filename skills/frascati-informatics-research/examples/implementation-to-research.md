@@ -2,7 +2,7 @@
 
 ## Input
 
-“Membuat aplikasi diagnosis penyakit tanaman menggunakan CNN.”
+“Building a plant-disease diagnosis app using a CNN.”
 
 ## Diagnosis
 

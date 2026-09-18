@@ -2,7 +2,7 @@
 
 ## Weak starting idea
 
-“Implementasi YOLO untuk deteksi helm pengendara.”
+“Implementing YOLO for rider helmet detection.”
 
 ## Diagnosis
 

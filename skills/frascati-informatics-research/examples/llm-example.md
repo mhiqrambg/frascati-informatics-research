@@ -2,7 +2,7 @@
 
 ## Weak starting idea
 
-“Fine-tuning LLM untuk pendidikan.”
+“Fine-tuning an LLM for education.”
 
 ## Diagnosis
 

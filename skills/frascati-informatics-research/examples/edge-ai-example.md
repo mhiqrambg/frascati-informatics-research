@@ -2,7 +2,7 @@
 
 ## Weak starting idea
 
-“Deploy model klasifikasi ke Raspberry Pi.”
+“Deploying a classification model to a Raspberry Pi.”
 
 ## Diagnosis
 

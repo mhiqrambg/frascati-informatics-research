@@ -2,7 +2,7 @@
 
 ## Weak starting idea
 
-“Membuat chatbot analisis sentimen Bahasa Indonesia.”
+“Building a sentiment-analysis chatbot for Indonesian text.”
 
 ## Researchable direction
 
