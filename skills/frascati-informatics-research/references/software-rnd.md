@@ -45,6 +45,21 @@ A collection of individually non-R&D systems projects can generate technological
 - A feasibility study using existing techniques before implementation is not R&D; feasibility work on a research project is part of R&D.  
   **Frascati basis:** Chapter 2, §2.114, p. 79.
 
+## Activities excluded from R&D
+
+Chapter 2, §2.8 lists activities that are closely linked to R&D but must be excluded from R&D measurement. These are common misattributions in Informatics theses.
+
+- Scientific and technical information services — collecting, coding, recording, classifying, disseminating, translating, analysing, and evaluating by bibliographic/patent/advisory services and conferences — are excluded, unless conducted solely or primarily for R&D support or within an R&D project.  
+  **Frascati basis:** Chapter 2, §§2.111-2.112, p. 78.
+- Testing and standardisation — maintaining national standards, calibrating secondary standards, and the routine testing and analysis of materials, components, products, or processes — are not R&D.  
+  **Frascati basis:** Chapter 2, §2.113, p. 79.
+- Specialised health care — the routine investigation and normal application of specialised medical knowledge — is usually not R&D; an R&D element may exist when carried out, for example, in university hospitals.  
+  **Frascati basis:** Chapter 2, §2.115, p. 79.
+- Policy-related studies and activities that provide close support to policy actions (policy advice, media relations, legal advice, public relations, administrative technical support) are excluded. Research that gives decision makers a thorough knowledge of social, economic, or natural phenomena is included.  
+  **Frascati basis:** Chapter 2, §§2.116-2.118, pp. 79-80.
+- Programmatic evaluations and intelligence/evidence-building for policy or programme advice are not automatically R&D; assess the expertise involved, how knowledge is codified, and how methodology quality is assured. There is a significant risk that socio-economic consultancy is inaccurately presented as R&D.  
+  **Frascati basis:** Chapter 2, §2.119, p. 80.
+
 ## S2 Informatics interpretation for datasets and benchmarks
 
 - “We created a dataset” is not a sufficient contribution. State the original knowledge gap and what method, evidence, or scientific question the dataset enables.
