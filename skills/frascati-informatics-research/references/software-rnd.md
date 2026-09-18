@@ -14,6 +14,16 @@ Software development is an innovation-related activity that sometimes incorporat
 - Listed examples include new operating systems/languages, original-technology search engines, re-engineering to resolve hardware/software conflicts, new or more efficient algorithms based on new techniques, and original encryption/security techniques.  
   **Frascati basis:** Chapter 2, §2.71, p. 68.
 
+## R&D type in computer and information sciences
+
+Frascati gives its own worked example for this field, which can be used to place a thesis on the basic/applied/experimental-development axis:
+
+- **Basic research:** research on the properties of general algorithms for handling large amounts of real-time data.
+- **Applied research:** research to reduce spam by understanding the structure or business model of spam, what spammers do, and their motivations.
+- **Experimental development:** a start-up takes code developed by researchers and develops the business case for the resulting software product for improved on-line marketing.
+
+**Frascati basis:** Chapter 2, §2.40, p. 57.
+
 ## Routine exclusions
 
 The following are not R&D when routine or based on already available advances:
