@@ -35,20 +35,22 @@ The repository deliberately does not redistribute the full OECD manual. `referen
 
 Locator pages use the PDF page numbers of the official OECD PDF (`9789264239012-en.pdf`, 402 pp.), matching the `<!-- Page N -->` markers in the local conversion. The printed folio at the foot of each page is the PDF page minus 2. Every locator in the ledger and examples is verified against the official PDF.
 
-## Install with `npx skills`
+## Install
 
-The [skills CLI](https://www.skills.sh) installs this skill directly from GitHub into any supported agent (CodeBuddy, Claude Code, OpenCode, Cursor, Codex, and [many more](https://github.com/vercel-labs/skills#supported-agents)):
+The [skills CLI](https://www.skills.sh) installs this skill directly from GitHub into any supported agent (Claude Code, Codex, Cursor, OpenCode, Windsurf, and [many more](https://github.com/vercel-labs/skills#supported-agents)). It auto-detects the agents installed on your machine, so no configuration is required.
 
 ```bash
 # Install into the agents detected on your machine
 npx skills add mhiqrambg/frascati-informatics-research
 
-# Target specific agents
-npx skills add mhiqrambg/frascati-informatics-research -a codebuddy -a claude-code -a opencode
+# Install globally, so the skill is available in every project
+npx skills add mhiqrambg/frascati-informatics-research --global
 
-# Global install, no prompts (e.g. for CI or a one-shot setup)
-npx skills add mhiqrambg/frascati-informatics-research -g -a codebuddy -y
+# Install globally and skip all prompts (non-interactive / CI-friendly)
+npx skills add mhiqrambg/frascati-informatics-research --global --yes
 ```
+
+By default the skill is installed into the current project (`./skills/`); the `--global` flag installs it into your user directory so it is available everywhere.
 
 Preview the skill without installing, or use it once without installing:
 
@@ -64,39 +66,18 @@ npx skills update frascati-informatics-research
 npx skills remove frascati-informatics-research
 ```
 
-## OpenCode
+### Manual install
 
-This repository includes `opencode.json`, which registers `skills/` for project-local use. Restart OpenCode after cloning the repository.
-
-To install globally:
+The skill folder is self-contained and can be symlinked into any agent's skills directory. For example:
 
 ```bash
-mkdir -p ~/.config/opencode/skills
+# Global, for any agent that reads skills from ~/.agents/skills
+mkdir -p ~/.agents/skills
 ln -s "$(pwd)/skills/frascati-informatics-research" \
-  ~/.config/opencode/skills/frascati-informatics-research
+  ~/.agents/skills/frascati-informatics-research
 ```
 
-Use `cp -R` rather than `ln -s` if a static copy is preferred. Restart OpenCode after installing.
-
-## Claude Code
-
-Install the same self-contained folder project-locally:
-
-```bash
-mkdir -p .claude/skills
-ln -s "$(pwd)/skills/frascati-informatics-research" \
-  .claude/skills/frascati-informatics-research
-```
-
-Or install globally:
-
-```bash
-mkdir -p ~/.claude/skills
-ln -s "$(pwd)/skills/frascati-informatics-research" \
-  ~/.claude/skills/frascati-informatics-research
-```
-
-Restart Claude Code or start a new session after installing. The folder is deliberately self-contained so both tools use the same version.
+Use `cp -R` instead of `ln -s` for a static copy. Adjust the target directory to match your agent's convention. This repository also includes `opencode.json`, which registers `skills/` for project-local use in OpenCode. Restart your agent after installing.
 
 ## Example Prompts
 
