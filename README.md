@@ -1,5 +1,7 @@
 # Frascati Informatics Research Skill
 
+[![skills.sh](https://skills.sh/b/mhiqrambg/frascati-informatics-research)](https://skills.sh/mhiqrambg/frascati-informatics-research)
+
 A portable AI skill for evaluating and transforming Master's-level Informatics thesis ideas into research-oriented studies. It applies the OECD _Frascati Manual 2015_ to distinguish a knowledge contribution from a software implementation.
 
 ## What It Does
@@ -32,6 +34,35 @@ skills/
 The repository deliberately does not redistribute the full OECD manual. `references/frascati-manual.md` is a limited, traceable locator ledger and is not a replacement for the official manual.
 
 Locator pages use the PDF page numbers of the official OECD PDF (`9789264239012-en.pdf`, 402 pp.), matching the `<!-- Page N -->` markers in the local conversion. The printed folio at the foot of each page is the PDF page minus 2. Every locator in the ledger and examples is verified against the official PDF.
+
+## Install with `npx skills`
+
+The [skills CLI](https://www.skills.sh) installs this skill directly from GitHub into any supported agent (CodeBuddy, Claude Code, OpenCode, Cursor, Codex, and [many more](https://github.com/vercel-labs/skills#supported-agents)):
+
+```bash
+# Install into the agents detected on your machine
+npx skills add mhiqrambg/frascati-informatics-research
+
+# Target specific agents
+npx skills add mhiqrambg/frascati-informatics-research -a codebuddy -a claude-code -a opencode
+
+# Global install, no prompts (e.g. for CI or a one-shot setup)
+npx skills add mhiqrambg/frascati-informatics-research -g -a codebuddy -y
+```
+
+Preview the skill without installing, or use it once without installing:
+
+```bash
+npx skills add mhiqrambg/frascati-informatics-research --list
+npx skills use mhiqrambg/frascati-informatics-research@frascati-informatics-research
+```
+
+Update or remove later:
+
+```bash
+npx skills update frascati-informatics-research
+npx skills remove frascati-informatics-research
+```
 
 ## OpenCode
 
