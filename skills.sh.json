@@ -1,0 +1,13 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Research",
+      "description": "Evaluate, critique, and transform Master's Informatics thesis ideas into defensible research using the OECD Frascati Manual 2015.",
+      "skills": [
+        "frascati-informatics-research"
+      ]
+    }
+  ]
+}
