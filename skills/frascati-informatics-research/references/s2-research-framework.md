@@ -33,6 +33,23 @@ Neither column is morally superior. The distinction identifies whether the propo
 7. Results are analysed, including limits and failures.
 8. The resulting knowledge can be reproduced or used beyond a single deployment.
 
+## Evidence Registry
+
+This is an **S2 Informatics interpretation and AI heuristic**, not a Frascati requirement.
+
+Register each state-of-the-art, gap, and novelty claim before it is used to justify the study.
+
+| ID | Claim | Source (DOI/URL) | Locator | Supports | Checked |
+|---|---|---|---|---|---|
+| E1 |  |  |  | yes / part / no | YYYY-MM-DD |
+
+- Every state-of-the-art, gap, and novelty claim needs one entry. A claim without an entry is `not established`.
+- The source must support the exact claim as written, not a nearby or broader claim.
+- `Supports` is `yes`, `part`, or `no`. For `part`, state what is missing and what would establish it.
+- Prefer primary sources; cite secondary sources only when they report the primary evidence precisely.
+- Record the checked date. Re-check before submission if the source is updated or retracted.
+- `no` and `part` entries do not support a gap or novelty claim; revise the claim or find another source.
+
 ## Minimum experimental specification
 
 - Unit of analysis and dataset/data source.
@@ -42,9 +59,12 @@ Neither column is morally superior. The distinction identifies whether the propo
 - Dependent metrics aligned with the question.
 - Scenarios including stress/domain-shift/resource conditions where relevant.
 - Ablation or component analysis if claiming a multi-component mechanism.
-- Repetitions, uncertainty intervals, or suitable statistical comparison when stochastic variation materially affects the claim.
+- Repetitions, uncertainty intervals, or suitable statistical comparison when stochastic variation materially affects the claim. Report the number of repetitions and seeds, the seed policy, and the confidence-interval method.
+- Effect size and the statistical test used, including its assumptions. Report raw and adjusted values where applicable.
+- Multiple-comparison handling when testing several hypotheses, baselines, or configurations: state the correction or justify its absence.
+- Missing data, exclusions, and dropped runs: state the rule, count, and effect on results.
 - Reproduction package: code/version/configuration/seed/data-access protocol where ethically and legally feasible.
-- Failure-mode and limitation analysis.
+- Failure-mode and limitation analysis: report failed runs, stress conditions, and observed breakdowns, not only successful cases.
 
 ## Research ethics and data governance
 
@@ -67,3 +87,38 @@ This is an **S2 Informatics interpretation and AI heuristic**, not a Frascati cl
 | Insufficient evidence to judge | Required details or literature evidence are absent. |
 
 Do not rank topics as “best” without evidence and user-specific constraints.
+
+## Validation Decision Rules
+
+This is an **S2 Informatics interpretation and AI heuristic**, not a Frascati requirement.
+
+Apply these rules to the proposal as submitted, not to its stated ambition.
+
+| Status | Conditions |
+|---|---|
+| Strong | All applicable gate items are supported; the gap and novelty are evidenced by `yes` registry entries; baselines and a reproduction plan are present. |
+| Moderate | No critical failure; only non-critical gaps remain; at least one credible path to the missing evidence is specified. |
+| Weak | The gap, research question, or method is vague; substantial reframing is needed before the study is researchable. |
+| Primarily implementation-oriented | The endpoint is an artifact, integration, or routine engineering activity with no knowledge claim. |
+| Insufficient evidence to judge | The proposal or source evidence needed to apply the other rules is missing. |
+
+Critical items are: a gap evidenced by sources; a claim stated so that it can be falsified; at least one baseline or comparison that could falsify it; and confirmed feasibility for any access on which the study depends. A failed critical item blocks **Strong** and **Moderate** regardless of other strengths or any numeric score.
+
+## Feasibility Gate
+
+This is an **S2 Informatics interpretation and AI heuristic**, not a Frascati requirement.
+
+Mark each item `confirmed`, `not confirmed`, or `not applicable`. `not applicable` requires a stated reason.
+
+| Item | Status | Evidence or note |
+|---|---|---|
+| Data access and terms |  |  |
+| Model or API access and terms |  |  |
+| Licence for use and redistribution |  |  |
+| Compute and time budget |  |  |
+| Identifiable personal or sensitive data |  |  |
+| Ethics / IRB review |  |  |
+| Human-evaluation safeguards |  |  |
+| Domain-specific harms and mitigations |  |  |
+
+Any `not confirmed` item on which the study depends blocks **Strong** and **Moderate** until resolved or the scope is reduced.

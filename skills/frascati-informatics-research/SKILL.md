@@ -130,6 +130,61 @@ Before recommending a topic, check every item:
 
 If a required item fails, state the missing evidence and next investigation needed. Do not manufacture a complete proposal.
 
+## Validation Mode
+
+**S2 Informatics interpretation:** this mode is a thesis-validation procedure, not a Frascati R&D classification. Steps 2-4 use the Frascati criteria; the validation rules, record, and verdict are S2 operationalisation.
+
+Use when the user asks whether a planned study is valid, ready, or fundable. Validate the structure and evidence of the plan; do not judge whether the results would be true.
+
+### Inputs
+
+Proposal or research question, claimed state of the art, claimed gap, method/mechanism, data/model/API plan, evaluation plan, and ethics plan. A missing input is recorded as `insufficient evidence`, not filled by inference.
+
+### Procedure
+
+1. Separate the research question, the artifact, and the implementation work (step 2). A plan whose endpoint is only an artifact fails validation regardless of tooling quality.
+2. Fill the five-criteria table from step 3 with evidence, not assertions. Each cell cites the proposal text or an external source, not a restatement of intent.
+3. Build an evidence registry from the evidence ladder in `references/s2-research-framework.md`: for each ladder rung, record the claim, its source, and its locator. Unlocatable claims enter the registry as `not established`.
+4. Check the plan against the minimum experimental specification and the ethics/data-governance requirements in `references/s2-research-framework.md`, then against the Feasibility Gate in the same reference. Record each missing element; do not substitute a plausible default.
+5. Run the step 7 quality gate against the proposal as written. Do not restate its items here.
+6. Produce a Validation Record.
+
+### Rules
+
+- Every state-of-the-art, gap, or novelty claim needs a source locator. Without one, mark it `not established`.
+- `supported` requires evidence; `partly supported` must name what is missing; `insufficient evidence` is not a pass.
+- No numeric score overrides a failed criterion.
+- A failed critical item — gap not evidenced, claim not falsifiable, no baseline or comparison that could falsify it, or feasibility not confirmed (including ethics/IRB) — blocks a Strong or Moderate verdict. See the decision rules in `references/s2-research-framework.md`.
+- Do not validate from memory. Read the proposal and the cited sources; if a source is unavailable, say so.
+
+### Validation Record
+
+The table must include every step 7 gate item, not only the rows below.
+
+| Gate item / claim | Evidence | Source locator | Status | Missing or next action |
+|---|---|---|---|---|
+| Research problem | | | | |
+| State of the art | | | | |
+| Research gap | | | | |
+| Novelty vs comparison set | | | | |
+| Uncertainty | | | | |
+| Method / mechanism | | | | |
+| Baselines | | | | |
+| Data / model / API rights | | | | |
+| Evaluation plan | | | | |
+| Reproducibility | | | | |
+| Ethics / data governance | | | | |
+| Contribution as knowledge | | | | |
+
+Status values: `supported`, `partly supported`, `unsupported`, `insufficient evidence`, `not applicable`.
+
+Close the record with:
+
+- **Verdict:** one of the status labels in `references/s2-research-framework.md`.
+- **R&D type:** Basic Research, Applied Research, Experimental Development, a qualified combination, or `not established`.
+- **Research depth:** the step 5 focus that the evidence supports.
+- **Missing evidence:** ordered list, most critical first.
+
 ## Special Diagnostics
 
 ### Framework claims
@@ -162,6 +217,8 @@ A technology readiness level (TRL) is not a Frascati R&D criterion. Frascati not
 ## Output Schema
 
 Use this structure whenever evaluating a thesis idea. Keep unknown claims visibly unknown.
+
+If the user asks whether a planned study is valid, ready, or fundable, use **Validation Mode** instead of this schema.
 
 # Research Diagnosis
 
@@ -207,7 +264,7 @@ Finish with **Quality-gate status**, **Ethics/data-governance status**, and a sh
 
 - Cite Frascati claims inline as: `Frascati basis: Chapter 2, §2.68, p. 67.`
 - Cite a range only when every included paragraph supports the exact claim.
-- Page numbers refer to the PDF page numbers of the official OECD PDF, matching the `<!-- Page N -->` markers in the local primary-source Markdown. The printed folio is the PDF page minus 2. If the marker is absent, omit the page rather than guess.
+- Page numbers refer to the PDF page numbers of the official OECD PDF, matching the `<!-- Page N -->` markers in the full local conversion (`Frascati Manual 2015.md`). The printed folio is the PDF page minus 2. If the marker is absent, omit the page rather than guess.
 - Do not cite this skill's S2 interpretation or AI heuristic as Frascati.
 
 ## Examples
@@ -217,3 +274,4 @@ Finish with **Quality-gate status**, **Ethics/data-governance status**, and a sh
 - `examples/nlp-example.md`
 - `examples/llm-example.md`
 - `examples/edge-ai-example.md`
+- `examples/validation-record.md`

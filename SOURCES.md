@@ -16,7 +16,7 @@ The repository does not distribute the complete OECD manual, PDF, or conversion 
 
 ## Verification policy
 
-- Locator pages use the PDF page numbers of the official OECD PDF (`9789264239012-en.pdf`), matching the `<!-- Page N -->` markers in the local conversion. The printed folio at the foot of each page is the PDF page minus 2.
+- Locator pages use the PDF page numbers of the official OECD PDF (`9789264239012-en.pdf`), matching the `<!-- Page N -->` markers in the full local conversion (`Frascati Manual 2015.md`, 402 pp.). The printed folio at the foot of each page is the PDF page minus 2.
 - The ledger supports only the claims explicitly recorded in it.
 - For any other Frascati claim, verify the wording and locator in an official OECD copy before citing it.
 - If verification is unavailable, output `Source location not verified` rather than infer a locator.

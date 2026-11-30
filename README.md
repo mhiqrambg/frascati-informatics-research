@@ -10,8 +10,11 @@ A portable AI skill for evaluating and transforming Master's-level Informatics t
 - Distinguishes basic research, applied research, and experimental development.
 - Diagnoses implementation-centered proposals and transforms them into evidence-led research questions and experiments.
 - Evaluates AI, ML, CV, NLP, LLM, Edge AI, datasets, benchmarks, prototypes, RAG, and software systems without assuming that any is automatically R&D.
-- Applies the Chapter 2 exclusions (§2.8) to activities often mistaken for R&D: information services, routine testing and standardisation, specialised health care, policy-related studies, and programmatic evaluations.
+- Applies the Chapter 2 exclusions (Section 2.8, pp. 78-81) to activities often mistaken for R&D: information services, routine testing and standardisation, specialised health care, policy-related studies, and programmatic evaluations.
 - Keeps **Frascati basis**, **S2 Informatics interpretation**, and **AI heuristic** separate. The Manual does not discuss AI, ML, or LLMs explicitly; AI-specific reasoning is labelled as interpretation, not as a Frascati claim.
+- Runs a Validation Mode that records evidence per claim and rejects state-of-the-art, research-gap, and novelty claims without a source locator.
+
+Validation Mode is an **S2 Informatics interpretation** and a rubric for checking a planned study, not a Frascati requirement and not an empirical validator. It can check R&D status, the distinction between research and implementation, evidence completeness, and whether feasibility is evidenced; it cannot verify whether the literature's claims are true, whether data access is real, whether the study can be executed on schedule, or whether the experiment has adequate statistical power.
 
 ## Repository Layout
 
@@ -28,12 +31,13 @@ skills/
         ├── cv-example.md
         ├── nlp-example.md
         ├── llm-example.md
-        └── edge-ai-example.md
+        ├── edge-ai-example.md
+        └── validation-record.md
 ```
 
 The repository deliberately does not redistribute the full OECD manual. `references/frascati-manual.md` is a limited, traceable locator ledger and is not a replacement for the official manual.
 
-Locator pages use the PDF page numbers of the official OECD PDF (`9789264239012-en.pdf`, 402 pp.), matching the `<!-- Page N -->` markers in the local conversion. The printed folio at the foot of each page is the PDF page minus 2. Every locator in the ledger and examples is verified against the official PDF.
+Locator pages use the PDF page numbers of the official OECD PDF (`9789264239012-en.pdf`, 402 pp.), matching the `<!-- Page N -->` markers in the full local conversion (`Frascati Manual 2015.md`). The chapter-2 extract (`Frascati Manual 2015 chapter 2.md`) restarts at Page 1 and is not used for locators. The printed folio at the foot of each page is the PDF page minus 2. Every locator in the ledger and examples is verified against the official PDF.
 
 ## Install
 
@@ -85,6 +89,7 @@ Use `cp -R` instead of `ln -s` for a static copy. Adjust the target directory to
 - `Transform my idea of fine-tuning an LLM for education into a research question and an experimental design.`
 - `Evaluate this Edge AI framework against the five Frascati criteria.`
 - `Is this new dataset, model benchmark, and RAG prototype a knowledge contribution or an implementation?`
+- `Validate this research plan: is the gap evidenced, are the baselines defined, and does the experiment answer the question?`
 
 ## Source and Attribution
 

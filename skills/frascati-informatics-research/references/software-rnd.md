@@ -14,15 +14,13 @@ Software development is an innovation-related activity that sometimes incorporat
 - Listed examples include new operating systems/languages, original-technology search engines, re-engineering to resolve hardware/software conflicts, new or more efficient algorithms based on new techniques, and original encryption/security techniques.  
   **Frascati basis:** Chapter 2, §2.71, p. 68.
 
-## R&D type in computer and information sciences
+## Placing software work on the R&D type axis
 
-Frascati gives its own worked example for this field, which can be used to place a thesis on the basic/applied/experimental-development axis:
+The 2015 manual's worked examples for differentiating basic, applied, and experimental development (§2.40, pp. 55-57) cover natural sciences and engineering, not computer and information sciences. It gives no field-specific worked example for placing software on that axis.
 
-- **Basic research:** research on the properties of general algorithms for handling large amounts of real-time data.
-- **Applied research:** research to reduce spam by understanding the structure or business model of spam, what spammers do, and their motivations.
-- **Experimental development:** a start-up takes code developed by researchers and develops the business case for the resulting software product for improved on-line marketing.
+Place a software thesis on the axis using the general definitions in §2.9 (p. 47), §2.25 (p. 52), §2.29 (p. 53), and §2.32 (p. 53). Any conclusion that a specific software study is basic, applied, or experimental development is **S2 Informatics interpretation**, not a Frascati worked example.
 
-**Frascati basis:** Chapter 2, §2.40, p. 57.
+**Frascati basis:** Chapter 2, §2.40, pp. 55-57; §2.9, p. 47; §2.25, p. 52; §2.29, p. 53; §2.32, p. 53.
 
 ## Routine exclusions
 
@@ -45,7 +43,7 @@ A collection of individually non-R&D systems projects can generate technological
 ## Data, big-data, benchmarking, and demonstration boundaries
 
 - General-purpose or routinely collected data are not R&D merely because they are later analysed. Data collection, processing, and interpretation can be R&D when they are specially undertaken for a scientific project, or when the project develops new methods for those activities.  
-  **Frascati basis:** Chapter 2, §2.90, p. 72.
+  **Frascati basis:** Chapter 2, §2.90, pp. 72-73; §2.17, p. 49.
 - A big-data project is R&D only if it meets all five criteria, including a clearly identified original knowledge gap and resources focused on it. Tools that facilitate reproducibility are R&D only when explicitly part of the project objectives and budget; otherwise they are dissemination.  
   **Frascati basis:** Chapter 2, §2.93, pp. 73-74.
 - Standard testing and benchmarking are not R&D; devising new or substantially improved testing methods can be R&D.  
@@ -57,10 +55,10 @@ A collection of individually non-R&D systems projects can generate technological
 
 ## Activities excluded from R&D
 
-Chapter 2, §2.8 lists activities that are closely linked to R&D but must be excluded from R&D measurement. These are common misattributions in Informatics theses.
+Chapter 2, Section 2.8, "Activities to be excluded from R&D" (pp. 78-81), lists activities that are closely linked to R&D but must be excluded from R&D measurement. These are common misattributions in Informatics theses.
 
 - Scientific and technical information services — collecting, coding, recording, classifying, disseminating, translating, analysing, and evaluating by bibliographic/patent/advisory services and conferences — are excluded, unless conducted solely or primarily for R&D support or within an R&D project.  
-  **Frascati basis:** Chapter 2, §§2.111-2.112, p. 78.
+  **Frascati basis:** Chapter 2, §§2.111-2.112, pp. 78-79.
 - Testing and standardisation — maintaining national standards, calibrating secondary standards, and the routine testing and analysis of materials, components, products, or processes — are not R&D.  
   **Frascati basis:** Chapter 2, §2.113, p. 79.
 - Specialised health care — the routine investigation and normal application of specialised medical knowledge — is usually not R&D; an R&D element may exist when carried out, for example, in university hospitals.  
