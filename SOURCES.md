@@ -18,7 +18,7 @@ The repository does not distribute the complete OECD manual, PDF, or conversion 
 
 - Locator pages use the PDF page numbers of the official OECD PDF (`9789264239012-en.pdf`), matching the `<!-- Page N -->` markers in the full local conversion (`Frascati Manual 2015.md`, 402 pp.). The printed folio at the foot of each page is the PDF page minus 2.
 - The ledger supports only the claims explicitly recorded in it.
-- For any other Frascati claim, verify the wording and locator in an official OECD copy before citing it.
+- For any other Frascati claim, supply the relevant passage and locator from an official OECD copy. The skill does not retrieve the copy from a link.
 - If verification is unavailable, output `Source location not verified` rather than infer a locator.
 - Frascati is an R&D-identification and measurement framework. It is not a universal Master's-thesis regulation.
 

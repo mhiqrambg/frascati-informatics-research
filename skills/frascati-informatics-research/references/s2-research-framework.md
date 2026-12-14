@@ -43,12 +43,12 @@ Register each state-of-the-art, gap, and novelty claim before it is used to just
 |---|---|---|---|---|---|
 | E1 |  |  |  | yes / part / no | YYYY-MM-DD |
 
-- Every state-of-the-art, gap, and novelty claim needs one entry. A claim without an entry is `not established`.
-- The source must support the exact claim as written, not a nearby or broader claim.
+- Every state-of-the-art, gap, and novelty claim needs one entry. Mark it `not established` when the supporting passage or locator is missing; a DOI or URL alone does not suffice.
+- The supplied passage must support the exact claim as written, not a nearby or broader claim.
 - `Supports` is `yes`, `part`, or `no`. For `part`, state what is missing and what would establish it.
-- Prefer primary sources; cite secondary sources only when they report the primary evidence precisely.
-- Record the checked date. Re-check before submission if the source is updated or retracted.
-- `no` and `part` entries do not support a gap or novelty claim; revise the claim or find another source.
+- Among supplied materials, prefer primary sources; cite secondary sources only when they report the primary evidence precisely.
+- Record when the supplied passage was checked. Before submission, the researcher should check whether the source was updated or retracted.
+- `no` and `part` entries do not establish a gap or novelty claim; narrow the claim to what the evidence supports or ask the user for a stronger passage and locator.
 
 ## Minimum experimental specification
 

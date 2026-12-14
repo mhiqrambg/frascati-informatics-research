@@ -5,7 +5,7 @@
 Frascati Manual 2015 is a statistical manual for identifying and measuring R&D activities. Its Chapter 2 explicitly says that its focus is definitions for measurement purposes. It is not a Master's-thesis handbook.  
 **Frascati basis:** Chapter 2, §2.4, p. 46.
 
-The locator pages below are **PDF page numbers** in the official OECD PDF (`9789264239012-en.pdf`, 402 pp.), which is the numbering used by the `<!-- Page N -->` markers in the local conversion. To convert to the printed folio shown at the foot of each page, subtract 2 (printed folio = PDF page − 2). Verify any claim beyond this ledger against the official manual before citing it.
+The locator pages below are **PDF page numbers** in the official OECD PDF (`9789264239012-en.pdf`, 402 pp.), which is the numbering used by the `<!-- Page N -->` markers in the local conversion. To convert to the printed folio shown at the foot of each page, subtract 2 (printed folio = PDF page − 2). For claims beyond this ledger, use the relevant official passage and locator supplied by the user, or report `Source location not verified`.
 
 ## Definition and criteria
 

@@ -12,9 +12,11 @@ A portable AI skill for evaluating and transforming Master's-level Informatics t
 - Evaluates AI, ML, CV, NLP, LLM, Edge AI, datasets, benchmarks, prototypes, RAG, and software systems without assuming that any is automatically R&D.
 - Applies the Chapter 2 exclusions (Section 2.8, pp. 78-81) to activities often mistaken for R&D: information services, routine testing and standardisation, specialised health care, policy-related studies, and programmatic evaluations.
 - Keeps **Frascati basis**, **S2 Informatics interpretation**, and **AI heuristic** separate. The Manual does not discuss AI, ML, or LLMs explicitly; AI-specific reasoning is labelled as interpretation, not as a Frascati claim.
-- Runs a Validation Mode that records evidence per claim and rejects state-of-the-art, research-gap, and novelty claims without a source locator.
+- Runs a Validation Mode that records evidence per claim and marks state-of-the-art, research-gap, and novelty claims as `not established` without a supporting passage and source locator.
 
 Validation Mode is an **S2 Informatics interpretation** and a rubric for checking a planned study, not a Frascati requirement and not an empirical validator. It can check R&D status, the distinction between research and implementation, evidence completeness, and whether feasibility is evidenced; it cannot verify whether the literature's claims are true, whether data access is real, whether the study can be executed on schedule, or whether the experiment has adequate statistical power.
+
+Supply the proposal and relevant excerpts or documents with page, section, figure, or table locators. The skill uses these materials and its bundled references; it does not search for literature or fetch sources from links. A URL or DOI identifies a citation but does not replace the supporting passage.
 
 ## Repository Layout
 
@@ -89,13 +91,13 @@ Use `cp -R` instead of `ln -s` for a static copy. Adjust the target directory to
 - `Transform my idea of fine-tuning an LLM for education into a research question and an experimental design.`
 - `Evaluate this Edge AI framework against the five Frascati criteria.`
 - `Is this new dataset, model benchmark, and RAG prototype a knowledge contribution or an implementation?`
-- `Validate this research plan: is the gap evidenced, are the baselines defined, and does the experiment answer the question?`
+- `Validate the attached research plan and source excerpts: is the gap evidenced, are the baselines defined, and does the experiment answer the question?`
 
 ## Source and Attribution
 
 The Frascati basis is OECD (2015), _Frascati Manual 2015: Guidelines for Collecting and Reporting Data on Research and Experimental Development_, OECD Publishing, Paris. DOI: [10.1787/9789264239012-en](https://doi.org/10.1787/9789264239012-en).
 
-The full OECD manual is not included in this repository. For claims outside the verified ledger, users must consult an official OECD copy. The skill must report `Source location not verified` when that verification cannot be performed.
+The full OECD manual is not included in this repository. For claims outside the verified ledger, provide the relevant passage and locator from an official OECD copy. Without them, the skill reports `Source location not verified`.
 
 ## License and Sources
 
